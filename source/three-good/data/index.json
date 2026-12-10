@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-26",
-  "built": "2026-11-26 19:17",
+  "updated": "2026-12-10",
+  "built": "2026-12-10 19:52",
   "count": 96,
   "recent_n": 5,
   "rows": [
@@ -10,19 +10,14 @@
       "symbol": "600519",
       "industry": "食品饮料",
       "latest": {
-        "date": "2026-11-26",
-        "total": 75.7,
+        "date": "2026-12-10",
+        "total": 74.9,
         "verdict": "推荐",
         "icon": "🟢",
         "metric": "PE",
-        "pct": 19.3
+        "pct": 21.9
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 78.6,
-          "verdict": "推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 76.9,
@@ -42,9 +37,19 @@
           "date": "2026-11-26",
           "total": 75.7,
           "verdict": "推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 74.9,
+          "verdict": "推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 74.9,
+          "verdict": "推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 75.7,
@@ -88,90 +93,12 @@
       ]
     },
     {
-      "slug": "wanhua-huaxue",
-      "name": "万华化学",
-      "symbol": "600309",
-      "industry": "基础化工",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 73.9,
-        "verdict": "不推荐",
-        "icon": "🔴",
-        "metric": "PE",
-        "pct": 9.5
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 73.0,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 72.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 72.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 72.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 73.9,
-          "verdict": "不推荐"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 73.9,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 72.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 72.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 72.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 73.0,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 72.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 71.1,
-          "verdict": "推荐"
-        }
-      ]
-    },
-    {
       "slug": "ningde-shidai",
       "name": "宁德时代",
       "symbol": "300750",
       "industry": "电力设备",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 73.7,
         "verdict": "推荐",
         "icon": "🟢",
@@ -179,11 +106,6 @@
         "pct": 0.0
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 73.7,
-          "verdict": "推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 72.9,
@@ -203,9 +125,19 @@
           "date": "2026-11-26",
           "total": 73.7,
           "verdict": "推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 73.7,
+          "verdict": "推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 73.7,
+          "verdict": "推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 73.7,
@@ -249,175 +181,19 @@
       ]
     },
     {
-      "slug": "haitian-weiye",
-      "name": "海天味业",
-      "symbol": "603288",
-      "industry": "食品饮料",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 73.0,
-        "verdict": "推荐",
-        "icon": "🟢",
-        "metric": "PE",
-        "pct": 5.0
-      },
-      "series": [
-        {
-          "date": "2026-10-22",
-          "total": 73.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 73.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 73.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 73.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 73.0,
-          "verdict": "推荐"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 73.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 73.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 73.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 73.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 73.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-09-29",
-          "total": 74.5,
-          "verdict": "推荐"
-        }
-      ]
-    },
-    {
-      "slug": "dongpeng-yinliao",
-      "name": "东鹏饮料",
-      "symbol": "605499",
-      "industry": "食品饮料",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 71.7,
-        "verdict": "推荐",
-        "icon": "🟢",
-        "metric": "PE",
-        "pct": 2.2
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 71.7,
-          "verdict": "推荐"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 71.7,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 71.7,
-          "verdict": "推荐"
-        }
-      ]
-    },
-    {
       "slug": "mairui-yiliao",
       "name": "迈瑞医疗",
       "symbol": "300760",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
-        "total": 71.4,
+        "date": "2026-12-10",
+        "total": 73.4,
         "verdict": "推荐",
         "icon": "🟢",
         "metric": "PE",
-        "pct": 25.2
+        "pct": 23.9
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 73.4,
-          "verdict": "推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 73.4,
@@ -437,9 +213,19 @@
           "date": "2026-11-26",
           "total": 71.4,
           "verdict": "推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 73.4,
+          "verdict": "推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 73.4,
+          "verdict": "推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 71.4,
@@ -478,152 +264,162 @@
       ]
     },
     {
-      "slug": "haier-zhijia",
-      "name": "海尔智家",
-      "symbol": "600690",
-      "industry": "家用电器",
+      "slug": "haitian-weiye",
+      "name": "海天味业",
+      "symbol": "603288",
+      "industry": "食品饮料",
       "latest": {
-        "date": "2026-11-26",
-        "total": 70.9,
+        "date": "2026-12-10",
+        "total": 73.0,
         "verdict": "推荐",
         "icon": "🟢",
         "metric": "PE",
-        "pct": 18.2
+        "pct": 4.8
       },
       "series": [
         {
-          "date": "2026-10-22",
-          "total": 72.6,
-          "verdict": "推荐"
-        },
-        {
           "date": "2026-10-30",
-          "total": 72.6,
+          "total": 73.0,
           "verdict": "推荐"
         },
         {
           "date": "2026-11-05",
-          "total": 72.6,
+          "total": 73.0,
           "verdict": "推荐"
         },
         {
           "date": "2026-11-19",
-          "total": 70.9,
+          "total": 73.0,
           "verdict": "推荐"
         },
         {
           "date": "2026-11-26",
-          "total": 70.9,
+          "total": 73.0,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 73.0,
           "verdict": "推荐"
         }
       ],
       "history": [
         {
+          "date": "2026-12-10",
+          "total": 73.0,
+          "verdict": "推荐"
+        },
+        {
           "date": "2026-11-26",
-          "total": 70.9,
+          "total": 73.0,
           "verdict": "推荐"
         },
         {
           "date": "2026-11-19",
-          "total": 70.9,
+          "total": 73.0,
           "verdict": "推荐"
         },
         {
           "date": "2026-11-05",
-          "total": 72.6,
+          "total": 73.0,
           "verdict": "推荐"
         },
         {
           "date": "2026-10-30",
-          "total": 72.6,
+          "total": 73.0,
           "verdict": "推荐"
         },
         {
           "date": "2026-10-22",
-          "total": 72.6,
+          "total": 73.0,
           "verdict": "推荐"
         },
         {
           "date": "2026-09-29",
-          "total": 71.1,
+          "total": 74.5,
           "verdict": "推荐"
         }
       ]
     },
     {
-      "slug": "yunnan-baiyao",
-      "name": "云南白药",
-      "symbol": "000538",
-      "industry": "医药生物",
+      "slug": "wanhua-huaxue",
+      "name": "万华化学",
+      "symbol": "600309",
+      "industry": "基础化工",
       "latest": {
-        "date": "2026-11-26",
-        "total": 70.4,
-        "verdict": "推荐",
-        "icon": "🟢",
+        "date": "2026-12-10",
+        "total": 72.2,
+        "verdict": "不推荐",
+        "icon": "🔴",
         "metric": "PE",
-        "pct": 9.7
+        "pct": 12.4
       },
       "series": [
         {
-          "date": "2026-10-30",
-          "total": 70.4,
-          "verdict": "推荐"
-        },
-        {
           "date": "2026-11-05",
-          "total": 70.4,
-          "verdict": "推荐"
+          "total": 72.2,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-11-12",
-          "total": 70.4,
-          "verdict": "推荐"
+          "total": 72.2,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-11-19",
-          "total": 68.7,
-          "verdict": "可关注"
+          "total": 72.2,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-11-26",
-          "total": 70.4,
-          "verdict": "推荐"
+          "total": 73.9,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 72.2,
+          "verdict": "不推荐"
         }
       ],
       "history": [
         {
+          "date": "2026-12-10",
+          "total": 72.2,
+          "verdict": "不推荐"
+        },
+        {
           "date": "2026-11-26",
-          "total": 70.4,
-          "verdict": "推荐"
+          "total": 73.9,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-11-19",
-          "total": 68.7,
-          "verdict": "可关注"
+          "total": 72.2,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-11-12",
-          "total": 70.4,
-          "verdict": "推荐"
+          "total": 72.2,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-11-05",
-          "total": 70.4,
-          "verdict": "推荐"
+          "total": 72.2,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-10-30",
-          "total": 70.4,
-          "verdict": "推荐"
+          "total": 73.0,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-10-22",
-          "total": 71.7,
-          "verdict": "推荐"
+          "total": 72.2,
+          "verdict": "不推荐"
         },
         {
-          "date": "2026-09-29",
-          "total": 71.4,
+          "date": "2026-09-24",
+          "total": 71.1,
           "verdict": "推荐"
         }
       ]
@@ -634,19 +430,14 @@
       "symbol": "000999",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
-        "total": 70.2,
+        "date": "2026-12-10",
+        "total": 71.9,
         "verdict": "推荐",
         "icon": "🟢",
         "metric": "PE",
-        "pct": 12.6
+        "pct": 10.0
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 71.9,
-          "verdict": "推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 70.2,
@@ -666,9 +457,19 @@
           "date": "2026-11-26",
           "total": 70.2,
           "verdict": "推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 71.9,
+          "verdict": "推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 71.9,
+          "verdict": "推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 70.2,
@@ -707,24 +508,180 @@
       ]
     },
     {
+      "slug": "dongpeng-yinliao",
+      "name": "东鹏饮料",
+      "symbol": "605499",
+      "industry": "食品饮料",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 71.7,
+        "verdict": "推荐",
+        "icon": "🟢",
+        "metric": "PE",
+        "pct": 1.3
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 71.7,
+          "verdict": "推荐"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 71.7,
+          "verdict": "推荐"
+        }
+      ]
+    },
+    {
+      "slug": "haier-zhijia",
+      "name": "海尔智家",
+      "symbol": "600690",
+      "industry": "家用电器",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 70.9,
+        "verdict": "推荐",
+        "icon": "🟢",
+        "metric": "PE",
+        "pct": 12.2
+      },
+      "series": [
+        {
+          "date": "2026-10-30",
+          "total": 72.6,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 72.6,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 70.9,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 70.9,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 70.9,
+          "verdict": "推荐"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 70.9,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 70.9,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 70.9,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 72.6,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 72.6,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 72.6,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-09-29",
+          "total": 71.1,
+          "verdict": "推荐"
+        }
+      ]
+    },
+    {
       "slug": "zhongguo-zhongmian",
       "name": "中国中免",
       "symbol": "601888",
       "industry": "社会服务",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 69.9,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 5.3
+        "pct": 5.6
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 69.2,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 69.2,
@@ -744,9 +701,19 @@
           "date": "2026-11-26",
           "total": 69.9,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 69.9,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 69.9,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 69.9,
@@ -790,19 +757,14 @@
       "symbol": "600436",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 69.3,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 56.0
+        "pct": 63.4
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 76.0,
-          "verdict": "推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 69.3,
@@ -822,9 +784,19 @@
           "date": "2026-11-26",
           "total": 69.3,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 69.3,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 69.3,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 69.3,
@@ -873,19 +845,14 @@
       "symbol": "601628",
       "industry": "非银金融",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 69.3,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 21.7
+        "pct": 22.7
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 71.0,
-          "verdict": "推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 69.3,
@@ -905,9 +872,19 @@
           "date": "2026-11-26",
           "total": 69.3,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 69.3,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 69.3,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 69.3,
@@ -951,24 +928,351 @@
       ]
     },
     {
+      "slug": "yunnan-baiyao",
+      "name": "云南白药",
+      "symbol": "000538",
+      "industry": "医药生物",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 68.7,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 10.3
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 70.4,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 70.4,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 68.7,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 70.4,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 68.7,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 68.7,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 70.4,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 68.7,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 70.4,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 70.4,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 70.4,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 71.7,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-09-29",
+          "total": 71.4,
+          "verdict": "推荐"
+        }
+      ]
+    },
+    {
+      "slug": "aier-yanke",
+      "name": "爱尔眼科",
+      "symbol": "300015",
+      "industry": "医药生物",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 68.2,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 18.0
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 68.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 68.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 68.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 68.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 68.2,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 68.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 68.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 68.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 68.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 68.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 70.9,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 70.9,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 73.2,
+          "verdict": "推荐"
+        }
+      ]
+    },
+    {
+      "slug": "fuyao-boli",
+      "name": "福耀玻璃",
+      "symbol": "600660",
+      "industry": "汽车",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 67.7,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 21.6
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 67.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 65.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 65.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 65.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 67.7,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 67.7,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 65.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 65.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 65.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 67.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 67.7,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 67.7,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 68.2,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
+      "slug": "guodian-nanrui",
+      "name": "国电南瑞",
+      "symbol": "600406",
+      "industry": "电力设备",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 67.5,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 35.0
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 67.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 71.0,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 67.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 67.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 67.5,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 67.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 67.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 67.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 71.0,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 67.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 69.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 71.0,
+          "verdict": "推荐"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 69.0,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
       "slug": "zhongxin-zhengquan",
       "name": "中信证券",
       "symbol": "600030",
       "industry": "非银金融",
       "latest": {
-        "date": "2026-11-26",
-        "total": 68.7,
+        "date": "2026-12-10",
+        "total": 67.4,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 0.1
+        "pct": 1.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 65.9,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 67.4,
@@ -988,9 +1292,19 @@
           "date": "2026-11-26",
           "total": 68.7,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 67.4,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 67.4,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 68.7,
@@ -1034,180 +1348,19 @@
       ]
     },
     {
-      "slug": "aier-yanke",
-      "name": "爱尔眼科",
-      "symbol": "300015",
-      "industry": "医药生物",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 68.2,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 19.1
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 70.9,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 68.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 68.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 68.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 68.2,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 68.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 68.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 68.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 68.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 70.9,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 70.9,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 73.2,
-          "verdict": "推荐"
-        }
-      ]
-    },
-    {
-      "slug": "guodian-nanrui",
-      "name": "国电南瑞",
-      "symbol": "600406",
-      "industry": "电力设备",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 67.5,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 34.0
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 69.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 67.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 71.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 67.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 67.5,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 67.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 67.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 71.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 67.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 69.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 71.0,
-          "verdict": "推荐"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 69.0,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
       "slug": "huichuan-jishu",
       "name": "汇川技术",
       "symbol": "300124",
       "industry": "机械设备",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 67.3,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 1.9
+        "pct": 3.3
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 67.3,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 67.3,
@@ -1227,9 +1380,19 @@
           "date": "2026-11-26",
           "total": 67.3,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 67.3,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 67.3,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 67.3,
@@ -1273,19 +1436,14 @@
       "symbol": "601018",
       "industry": "交通运输",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 67.3,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 20.2
+        "pct": 24.5
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 69.0,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-10-30",
           "total": 69.0,
@@ -1305,9 +1463,19 @@
           "date": "2026-11-26",
           "total": 67.3,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 67.3,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 67.3,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 67.3,
@@ -1346,19 +1514,14 @@
       "symbol": "601816",
       "industry": "交通运输",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 66.7,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 13.0
+        "pct": 11.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 69.2,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 68.4,
@@ -1378,9 +1541,19 @@
           "date": "2026-11-26",
           "total": 66.7,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 66.7,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 66.7,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 66.7,
@@ -1424,19 +1597,14 @@
       "symbol": "600018",
       "industry": "交通运输",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 66.5,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 28.6
+        "pct": 31.6
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 66.5,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 68.5,
@@ -1456,9 +1624,19 @@
           "date": "2026-11-26",
           "total": 66.5,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 66.5,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 66.5,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 66.5,
@@ -1497,24 +1675,97 @@
       ]
     },
     {
+      "slug": "zhongguo-zhongche",
+      "name": "中国中车",
+      "symbol": "601766",
+      "industry": "机械设备",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 66.3,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 17.4
+      },
+      "series": [
+        {
+          "date": "2026-10-30",
+          "total": 69.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 66.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 66.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 65.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 66.3,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 66.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 65.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 66.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 66.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 69.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 69.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-29",
+          "total": 69.2,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
       "slug": "shunfeng-konggu",
       "name": "顺丰控股",
       "symbol": "002352",
       "industry": "交通运输",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 66.2,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 2.7
+        "pct": 3.1
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 67.0,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 66.2,
@@ -1534,9 +1785,19 @@
           "date": "2026-11-26",
           "total": 66.2,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 66.2,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 66.2,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 66.2,
@@ -1580,19 +1841,14 @@
       "symbol": "000651",
       "industry": "家用电器",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 65.9,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 54.2
+        "pct": 53.4
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 70.4,
-          "verdict": "推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 68.4,
@@ -1612,9 +1868,19 @@
           "date": "2026-11-26",
           "total": 65.9,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 65.9,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 65.9,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 65.9,
@@ -1663,19 +1929,14 @@
       "symbol": "600529",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 65.9,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 6.1
+        "pct": 7.3
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 64.2,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 64.2,
@@ -1695,9 +1956,19 @@
           "date": "2026-11-26",
           "total": 65.9,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 65.9,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 65.9,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 65.9,
@@ -1741,19 +2012,14 @@
       "symbol": "600036",
       "industry": "银行",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 65.7,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 36.0
+        "pct": 31.9
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 65.7,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 65.7,
@@ -1773,9 +2039,19 @@
           "date": "2026-11-26",
           "total": 65.7,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 65.7,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 65.7,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 65.7,
@@ -1824,19 +2100,14 @@
       "symbol": "601318",
       "industry": "非银金融",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 65.7,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 60.6
+        "pct": 63.1
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 72.7,
-          "verdict": "推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 65.7,
@@ -1856,9 +2127,19 @@
           "date": "2026-11-26",
           "total": 65.7,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 65.7,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 65.7,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 65.7,
@@ -1902,175 +2183,19 @@
       ]
     },
     {
-      "slug": "zhongguo-zhongche",
-      "name": "中国中车",
-      "symbol": "601766",
-      "industry": "机械设备",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 65.6,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 15.9
-      },
-      "series": [
-        {
-          "date": "2026-10-22",
-          "total": 69.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 69.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 66.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 66.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 65.6,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 65.6,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 66.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 66.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 69.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 69.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-29",
-          "total": 69.2,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
-      "slug": "fuyao-boli",
-      "name": "福耀玻璃",
-      "symbol": "600660",
-      "industry": "汽车",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 65.0,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 25.2
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 67.7,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 67.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 65.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 65.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 65.0,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 65.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 65.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 65.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 67.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 67.7,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 67.7,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 68.2,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
       "slug": "xiaoshangpin-cheng",
       "name": "小商品城",
       "symbol": "600415",
       "industry": "商贸零售",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 64.6,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 13.0
+        "pct": 18.5
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 67.0,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 64.6,
@@ -2090,9 +2215,19 @@
           "date": "2026-11-26",
           "total": 64.6,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 64.6,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 64.6,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 64.6,
@@ -2131,89 +2266,6 @@
         {
           "date": "2026-09-22",
           "total": 67.0,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
-      "slug": "lixun-jingmi",
-      "name": "立讯精密",
-      "symbol": "002475",
-      "industry": "电子",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 63.6,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 5.9
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 62.6,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 63.6,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 60.9,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 62.6,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 63.6,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 63.6,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 62.6,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 60.9,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 63.6,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 62.6,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 62.6,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 61.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-22",
-          "total": 61.5,
           "verdict": "可关注"
         }
       ]
@@ -2224,19 +2276,14 @@
       "symbol": "002007",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 63.4,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 66.6
+        "pct": 61.0
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 66.9,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 63.4,
@@ -2256,9 +2303,19 @@
           "date": "2026-11-26",
           "total": 63.4,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 63.4,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 63.4,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 63.4,
@@ -2302,19 +2359,14 @@
       "symbol": "600085",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 62.4,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 39.8
+        "pct": 39.4
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 62.4,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 59.9,
@@ -2334,9 +2386,19 @@
           "date": "2026-11-26",
           "total": 62.4,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 62.4,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 62.4,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 62.4,
@@ -2375,24 +2437,107 @@
       ]
     },
     {
+      "slug": "meidi-jituan",
+      "name": "美的集团",
+      "symbol": "000333",
+      "industry": "家用电器",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 62.3,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 51.6
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 64.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 64.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 62.3,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 62.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 64.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 64.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 62.3,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 64.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 65.8,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-18",
+          "total": 65.8,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
       "slug": "wuxi-apptec",
       "name": "药明康德",
       "symbol": "603259",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 62.2,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 11.2
+        "pct": 15.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 62.9,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 64.6,
@@ -2412,9 +2557,19 @@
           "date": "2026-11-26",
           "total": 62.2,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 62.2,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 62.2,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 62.2,
@@ -2463,19 +2618,14 @@
       "symbol": "600887",
       "industry": "食品饮料",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 61.4,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 36.8
+        "pct": 40.5
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 66.7,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 63.2,
@@ -2495,9 +2645,19 @@
           "date": "2026-11-26",
           "total": 61.4,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 61.4,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 61.4,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 61.4,
@@ -2541,107 +2701,19 @@
       ]
     },
     {
-      "slug": "zhongji-xuchuang",
-      "name": "中际旭创",
-      "symbol": "300308",
-      "industry": "通信",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 61.4,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 2.2
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 54.1,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 58.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 58.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 61.4,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 61.4,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 61.4,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 61.4,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 58.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 58.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 54.1,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 50.3,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 45.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-09-20",
-          "total": 48.2,
-          "verdict": "不推荐"
-        }
-      ]
-    },
-    {
       "slug": "zhongguo-chuanbo",
       "name": "中国船舶",
       "symbol": "600150",
       "industry": "国防军工",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 61.1,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 20.5
+        "pct": 20.6
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 61.1,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 61.1,
@@ -2661,9 +2733,19 @@
           "date": "2026-11-26",
           "total": 61.1,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 61.1,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 61.1,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 61.1,
@@ -2702,502 +2784,19 @@
       ]
     },
     {
-      "slug": "baiyun-jichang",
-      "name": "白云机场",
-      "symbol": "600004",
-      "industry": "交通运输",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 61.0,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 59.8
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 63.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 61.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 61.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 61.0,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 61.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 61.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 61.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 63.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 63.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-29",
-          "total": 64.2,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
-      "slug": "pingan-yinhang",
-      "name": "平安银行",
-      "symbol": "000001",
-      "industry": "银行",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 60.9,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 35.1
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 65.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 63.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 61.7,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.9,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 60.9,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 60.9,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.9,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 61.7,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 63.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 65.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 63.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 61.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-21",
-          "total": 61.0,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
-      "slug": "meidi-jituan",
-      "name": "美的集团",
-      "symbol": "000333",
-      "industry": "家用电器",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 60.8,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 55.1
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 62.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 64.8,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 64.8,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.8,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 60.8,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 60.8,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.8,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 64.8,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 64.8,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 62.3,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 64.8,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 65.8,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-18",
-          "total": 65.8,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
-      "slug": "luoyang-muye",
-      "name": "洛阳钼业",
-      "symbol": "603993",
-      "industry": "有色金属",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 60.5,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 0.0
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 58.6,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 58.6,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 58.6,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 58.6,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 60.5,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 60.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 58.6,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 58.6,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 58.6,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 58.6,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 56.9,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 56.3,
-          "verdict": "观望"
-        }
-      ]
-    },
-    {
-      "slug": "guoyao-gufen",
-      "name": "国药股份",
-      "symbol": "600511",
-      "industry": "医药生物",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 60.5,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 15.8
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 62.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 60.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 60.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 60.5,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 60.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 60.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 60.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 62.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 62.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-29",
-          "total": 63.1,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
-      "slug": "beifang-xitu",
-      "name": "北方稀土",
-      "symbol": "600111",
-      "industry": "有色金属",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 60.1,
-        "verdict": "可关注",
-        "icon": "🟡",
-        "metric": "PE",
-        "pct": 18.3
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 59.1,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 60.1,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 59.1,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.1,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 60.1,
-          "verdict": "可关注"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 60.1,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 60.1,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 59.1,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 60.1,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 59.1,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 59.1,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 55.8,
-          "verdict": "观望"
-        }
-      ]
-    },
-    {
       "slug": "zhongguo-yidong",
       "name": "中国移动",
       "symbol": "600941",
       "industry": "通信",
       "latest": {
-        "date": "2026-11-26",
-        "total": 60.0,
+        "date": "2026-12-10",
+        "total": 61.0,
         "verdict": "可关注",
         "icon": "🟡",
         "metric": "PE",
-        "pct": 99.3
+        "pct": 97.0
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 62.9,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 61.0,
@@ -3217,9 +2816,19 @@
           "date": "2026-11-26",
           "total": 60.0,
           "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 61.0,
+          "verdict": "可关注"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
         {
           "date": "2026-11-26",
           "total": 60.0,
@@ -3263,24 +2872,532 @@
       ]
     },
     {
+      "slug": "baiyun-jichang",
+      "name": "白云机场",
+      "symbol": "600004",
+      "industry": "交通运输",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 61.0,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 56.5
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 61.0,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 63.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 63.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-29",
+          "total": 64.2,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
+      "slug": "pingan-yinhang",
+      "name": "平安银行",
+      "symbol": "000001",
+      "industry": "银行",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 60.9,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 33.9
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 63.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 61.7,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.9,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.9,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 60.9,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 60.9,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.9,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.9,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 61.7,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 63.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 65.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 63.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-21",
+          "total": 61.0,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
+      "slug": "lixun-jingmi",
+      "name": "立讯精密",
+      "symbol": "002475",
+      "industry": "电子",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 60.9,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 10.4
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 63.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 60.9,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 62.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 63.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 60.9,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 60.9,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 63.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 62.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 60.9,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 63.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 62.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 62.6,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 61.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-22",
+          "total": 61.5,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
+      "slug": "guoyao-gufen",
+      "name": "国药股份",
+      "symbol": "600511",
+      "industry": "医药生物",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 60.5,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 11.3
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 60.5,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 62.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 62.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-29",
+          "total": 63.1,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
+      "slug": "zhongji-xuchuang",
+      "name": "中际旭创",
+      "symbol": "300308",
+      "industry": "通信",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 60.4,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 4.2
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 58.5,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 58.5,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 61.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 61.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 60.4,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 60.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 61.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 61.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 58.5,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 58.5,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 54.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 50.3,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 45.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-09-20",
+          "total": 48.2,
+          "verdict": "不推荐"
+        }
+      ]
+    },
+    {
+      "slug": "beifang-xitu",
+      "name": "北方稀土",
+      "symbol": "600111",
+      "industry": "有色金属",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 60.1,
+        "verdict": "可关注",
+        "icon": "🟡",
+        "metric": "PE",
+        "pct": 21.0
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 60.1,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 59.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.1,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.1,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 60.1,
+          "verdict": "可关注"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 60.1,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.1,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 60.1,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 59.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 60.1,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 59.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 59.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 55.8,
+          "verdict": "观望"
+        }
+      ]
+    },
+    {
       "slug": "zhongguo-hedian",
       "name": "中国核电",
       "symbol": "601985",
       "industry": "公用事业",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 59.8,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 98.2
+        "pct": 98.1
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 61.3,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-10-30",
           "total": 61.3,
@@ -3300,9 +3417,19 @@
           "date": "2026-11-26",
           "total": 59.8,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 59.8,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 59.8,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 59.8,
@@ -3341,19 +3468,14 @@
       "symbol": "002027",
       "industry": "传媒",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 59.7,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 63.6
+        "pct": 66.4
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 62.2,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 59.7,
@@ -3373,9 +3495,19 @@
           "date": "2026-11-26",
           "total": 59.7,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 59.7,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 59.7,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 59.7,
@@ -3414,102 +3546,19 @@
       ]
     },
     {
-      "slug": "sanyi-zhonggong",
-      "name": "三一重工",
-      "symbol": "600031",
-      "industry": "机械设备",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 59.4,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 34.0
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 59.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 59.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 59.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 59.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 59.4,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 59.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 59.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 59.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 59.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 59.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 62.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 61.8,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
       "slug": "dongeejiao",
       "name": "东阿阿胶",
       "symbol": "000423",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 59.4,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 29.8
+        "pct": 28.7
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 63.2,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 59.4,
@@ -3529,9 +3578,19 @@
           "date": "2026-11-26",
           "total": 59.4,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 59.4,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 59.4,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 59.4,
@@ -3575,19 +3634,14 @@
       "symbol": "600535",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 59.3,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 24.0
+        "pct": 22.0
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 58.3,
-          "verdict": "观望"
-        },
         {
           "date": "2026-10-30",
           "total": 58.3,
@@ -3607,9 +3661,19 @@
           "date": "2026-11-26",
           "total": 59.3,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 59.3,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 59.3,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 59.3,
@@ -3648,19 +3712,14 @@
       "symbol": "601336",
       "industry": "非银金融",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 59.2,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 10.4
+        "pct": 11.5
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 60.9,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 59.2,
@@ -3680,9 +3739,19 @@
           "date": "2026-11-26",
           "total": 59.2,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 59.2,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 59.2,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 59.2,
@@ -3731,19 +3800,14 @@
       "symbol": "600332",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 59.1,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 46.3
+        "pct": 45.0
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 61.1,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 55.8,
@@ -3763,9 +3827,19 @@
           "date": "2026-11-26",
           "total": 59.1,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 59.1,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 59.1,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 59.1,
@@ -3799,308 +3873,6 @@
         {
           "date": "2026-09-29",
           "total": 60.8,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
-      "slug": "yangguang-dianyuan",
-      "name": "阳光电源",
-      "symbol": "300274",
-      "industry": "电力设备",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 59.0,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 29.6
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 63.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 59.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 58.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 59.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 59.0,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 59.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 59.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 58.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 59.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 63.5,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 61.0,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 61.7,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
-      "slug": "daqin-tielu",
-      "name": "大秦铁路",
-      "symbol": "601006",
-      "industry": "交通运输",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 58.8,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 98.1
-      },
-      "series": [
-        {
-          "date": "2026-10-22",
-          "total": 58.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 58.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 58.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 58.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 58.8,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 58.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 58.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 58.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 58.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 58.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-29",
-          "total": 60.8,
-          "verdict": "可关注"
-        }
-      ]
-    },
-    {
-      "slug": "yanhu-gufen",
-      "name": "盐湖股份",
-      "symbol": "000792",
-      "industry": "基础化工",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 58.7,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 42.0
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 58.7,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 56.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 57.4,
-          "verdict": "观望"
-        }
-      ]
-    },
-    {
-      "slug": "zhongguo-tonghao",
-      "name": "中国通号",
-      "symbol": "688009",
-      "industry": "机械设备",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 58.4,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 43.0
-      },
-      "series": [
-        {
-          "date": "2026-10-22",
-          "total": 63.4,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 63.4,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 63.4,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 58.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 58.4,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 58.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 58.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 63.4,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 63.4,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 63.4,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-29",
-          "total": 63.6,
           "verdict": "可关注"
         }
       ]
@@ -4111,19 +3883,14 @@
       "symbol": "600900",
       "industry": "公用事业",
       "latest": {
-        "date": "2026-11-26",
-        "total": 58.3,
+        "date": "2026-12-10",
+        "total": 59.0,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 90.9
+        "pct": 84.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 61.3,
-          "verdict": "可关注"
-        },
         {
           "date": "2026-11-05",
           "total": 59.0,
@@ -4143,9 +3910,19 @@
           "date": "2026-11-26",
           "total": 58.3,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 59.0,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 59.0,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 58.3,
@@ -4189,80 +3966,490 @@
       ]
     },
     {
-      "slug": "guangqi-jishu",
-      "name": "光启技术",
-      "symbol": "002625",
-      "industry": "国防军工",
+      "slug": "yangguang-dianyuan",
+      "name": "阳光电源",
+      "symbol": "300274",
+      "industry": "电力设备",
       "latest": {
-        "date": "2026-11-26",
-        "total": 58.1,
+        "date": "2026-12-10",
+        "total": 59.0,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 21.7
+        "pct": 31.8
       },
       "series": [
         {
-          "date": "2026-10-30",
-          "total": 56.2,
-          "verdict": "观望"
-        },
-        {
           "date": "2026-11-05",
-          "total": 56.1,
+          "total": 59.0,
           "verdict": "观望"
         },
         {
           "date": "2026-11-12",
-          "total": 56.1,
+          "total": 58.0,
           "verdict": "观望"
         },
         {
           "date": "2026-11-19",
-          "total": 58.1,
+          "total": 59.0,
           "verdict": "观望"
         },
         {
           "date": "2026-11-26",
-          "total": 58.1,
+          "total": 59.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 59.0,
           "verdict": "观望"
         }
       ],
       "history": [
         {
+          "date": "2026-12-10",
+          "total": 59.0,
+          "verdict": "观望"
+        },
+        {
           "date": "2026-11-26",
-          "total": 58.1,
+          "total": 59.0,
           "verdict": "观望"
         },
         {
           "date": "2026-11-19",
-          "total": 58.1,
+          "total": 59.0,
           "verdict": "观望"
         },
         {
           "date": "2026-11-12",
-          "total": 56.1,
+          "total": 58.0,
           "verdict": "观望"
         },
         {
           "date": "2026-11-05",
-          "total": 56.1,
+          "total": 59.0,
           "verdict": "观望"
         },
         {
           "date": "2026-10-30",
-          "total": 56.2,
+          "total": 63.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 61.0,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 61.7,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
+      "slug": "daqin-tielu",
+      "name": "大秦铁路",
+      "symbol": "601006",
+      "industry": "交通运输",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 58.8,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 95.8
+      },
+      "series": [
+        {
+          "date": "2026-10-30",
+          "total": 58.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 58.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 58.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 58.8,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 58.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 58.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 58.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 58.8,
           "verdict": "观望"
         },
         {
           "date": "2026-10-22",
-          "total": 56.2,
+          "total": 58.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-29",
+          "total": 60.8,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
+      "slug": "yanhu-gufen",
+      "name": "盐湖股份",
+      "symbol": "000792",
+      "industry": "基础化工",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 58.7,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 45.0
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 58.7,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 56.8,
           "verdict": "观望"
         },
         {
           "date": "2026-09-24",
-          "total": 57.8,
+          "total": 57.4,
           "verdict": "观望"
+        }
+      ]
+    },
+    {
+      "slug": "sanyi-zhonggong",
+      "name": "三一重工",
+      "symbol": "600031",
+      "industry": "机械设备",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 58.7,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 35.1
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 59.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 59.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 59.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 59.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 58.7,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 59.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 59.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 59.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 59.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 59.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 62.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 61.8,
+          "verdict": "可关注"
+        }
+      ]
+    },
+    {
+      "slug": "luoyang-muye",
+      "name": "洛阳钼业",
+      "symbol": "603993",
+      "industry": "有色金属",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 58.6,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 0.5
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 58.6,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 58.6,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.6,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 58.6,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 58.6,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 60.5,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.6,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 58.6,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 58.6,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 58.6,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 56.9,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 56.3,
+          "verdict": "观望"
+        }
+      ]
+    },
+    {
+      "slug": "zhongguo-tonghao",
+      "name": "中国通号",
+      "symbol": "688009",
+      "industry": "机械设备",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 58.4,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 49.9
+      },
+      "series": [
+        {
+          "date": "2026-10-30",
+          "total": 63.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 63.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 58.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 58.4,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 58.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 58.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 63.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 63.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 63.4,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-29",
+          "total": 63.6,
+          "verdict": "可关注"
         }
       ]
     },
@@ -4272,19 +4459,14 @@
       "symbol": "600008",
       "industry": "环保",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 58.1,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 39.1
+        "pct": 39.2
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 58.1,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 57.3,
@@ -4304,9 +4486,19 @@
           "date": "2026-11-26",
           "total": 58.1,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 58.1,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 58.1,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 58.1,
@@ -4350,19 +4542,14 @@
       "symbol": "002594",
       "industry": "汽车",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 58.0,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 4.6
+        "pct": 4.5
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 53.8,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 53.8,
@@ -4382,9 +4569,19 @@
           "date": "2026-11-26",
           "total": 58.0,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 58.0,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 58.0,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 58.0,
@@ -4433,19 +4630,14 @@
       "symbol": "601607",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 58.0,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 18.0
+        "pct": 18.1
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 56.0,
-          "verdict": "观望"
-        },
         {
           "date": "2026-10-30",
           "total": 56.0,
@@ -4465,9 +4657,19 @@
           "date": "2026-11-26",
           "total": 58.0,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 58.0,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 58.0,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 58.0,
@@ -4501,102 +4703,19 @@
       ]
     },
     {
-      "slug": "shenghong-keji",
-      "name": "胜宏科技",
-      "symbol": "300476",
-      "industry": "电子",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 57.3,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 23.0
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 55.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 52.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 57.3,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 57.3,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 57.3,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 57.3,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 52.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 55.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 41.5,
-          "verdict": "不推荐"
-        }
-      ]
-    },
-    {
       "slug": "zijin-kuangye",
       "name": "紫金矿业",
       "symbol": "601899",
       "industry": "有色金属",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 57.1,
-        "verdict": "不推荐",
-        "icon": "🔴",
+        "verdict": "观望",
+        "icon": "🟠",
         "metric": "PE",
-        "pct": 0.0
+        "pct": 0.6
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 55.2,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 55.2,
@@ -4616,9 +4735,19 @@
           "date": "2026-11-26",
           "total": 57.1,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 57.1,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 57.1,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 57.1,
@@ -4667,19 +4796,14 @@
       "symbol": "600886",
       "industry": "公用事业",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 56.7,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 82.1
+        "pct": 80.7
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 61.5,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-10-30",
           "total": 61.5,
@@ -4699,9 +4823,19 @@
           "date": "2026-11-26",
           "total": 56.7,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 56.7,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 56.7,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 56.7,
@@ -4735,24 +4869,356 @@
       ]
     },
     {
+      "slug": "xingye-yinhang",
+      "name": "兴业银行",
+      "symbol": "601166",
+      "industry": "银行",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 56.4,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 51.1
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 56.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 56.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 56.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 56.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 56.4,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 56.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 56.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 56.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 56.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 56.4,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 60.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 60.2,
+          "verdict": "可关注"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 59.5,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-21",
+          "total": 59.5,
+          "verdict": "观望"
+        }
+      ]
+    },
+    {
+      "slug": "guangqi-jishu",
+      "name": "光启技术",
+      "symbol": "002625",
+      "industry": "国防军工",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 56.1,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 25.6
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 56.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 56.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 58.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 56.1,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 56.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 58.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 58.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 56.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 56.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 56.2,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 56.2,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 57.8,
+          "verdict": "观望"
+        }
+      ]
+    },
+    {
+      "slug": "jianshe-yinhang",
+      "name": "建设银行",
+      "symbol": "601939",
+      "industry": "银行",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 56.0,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 98.5
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 56.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 56.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 56.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 54.3,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 56.0,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 56.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 54.3,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 56.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 56.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 56.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 56.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 56.0,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 55.3,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-21",
+          "total": 55.3,
+          "verdict": "观望"
+        }
+      ]
+    },
+    {
+      "slug": "chuantou-nengyuan",
+      "name": "川投能源",
+      "symbol": "600674",
+      "industry": "公用事业",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 55.8,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 93.8
+      },
+      "series": [
+        {
+          "date": "2026-10-30",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 55.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 55.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 55.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 55.8,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 55.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 55.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 55.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 55.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 58.7,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-29",
+          "total": 57.6,
+          "verdict": "观望"
+        }
+      ]
+    },
+    {
       "slug": "hengru-yiyao",
       "name": "恒瑞医药",
       "symbol": "600276",
       "industry": "医药生物",
       "latest": {
-        "date": "2026-11-26",
-        "total": 56.4,
+        "date": "2026-12-10",
+        "total": 55.7,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 0.4
+        "pct": 1.4
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 56.4,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 55.7,
@@ -4772,9 +5238,19 @@
           "date": "2026-11-26",
           "total": 56.4,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 55.7,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 55.7,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 56.4,
@@ -4818,180 +5294,19 @@
       ]
     },
     {
-      "slug": "xingye-yinhang",
-      "name": "兴业银行",
-      "symbol": "601166",
-      "industry": "银行",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 56.4,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 64.3
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 60.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 56.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 56.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 56.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 56.4,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 56.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 56.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 56.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 56.4,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 60.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 60.2,
-          "verdict": "可关注"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 59.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-21",
-          "total": 59.5,
-          "verdict": "观望"
-        }
-      ]
-    },
-    {
-      "slug": "chuantou-nengyuan",
-      "name": "川投能源",
-      "symbol": "600674",
-      "industry": "公用事业",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 55.8,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 93.9
-      },
-      "series": [
-        {
-          "date": "2026-10-22",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 55.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 55.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 55.8,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 55.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 55.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 55.8,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 58.7,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-29",
-          "total": 57.6,
-          "verdict": "观望"
-        }
-      ]
-    },
-    {
       "slug": "zhongguo-shiyou",
       "name": "中国石油",
       "symbol": "601857",
       "industry": "石油石化",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 55.1,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 47.3
+        "pct": 48.2
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 52.6,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 52.6,
@@ -5011,9 +5326,19 @@
           "date": "2026-11-26",
           "total": 55.1,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 55.1,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 55.1,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 55.1,
@@ -5057,19 +5382,14 @@
       "symbol": "001965",
       "industry": "交通运输",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 54.9,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 82.6
+        "pct": 82.4
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 58.5,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 57.7,
@@ -5089,9 +5409,19 @@
           "date": "2026-11-26",
           "total": 54.9,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 54.9,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 54.9,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 54.9,
@@ -5135,19 +5465,14 @@
       "symbol": "003816",
       "industry": "公用事业",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 54.9,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 88.4
+        "pct": 92.2
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 54.9,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 54.9,
@@ -5167,9 +5492,19 @@
           "date": "2026-11-26",
           "total": 54.9,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 54.9,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 54.9,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 54.9,
@@ -5213,19 +5548,14 @@
       "symbol": "002371",
       "industry": "电子",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 54.8,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 32.4
+        "pct": 33.7
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 54.8,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 54.8,
@@ -5245,9 +5575,19 @@
           "date": "2026-11-26",
           "total": 54.8,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 54.8,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 54.8,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 54.8,
@@ -5291,107 +5631,19 @@
       ]
     },
     {
-      "slug": "jianshe-yinhang",
-      "name": "建设银行",
-      "symbol": "601939",
-      "industry": "银行",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 54.3,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 99.5
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 56.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 56.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 56.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 56.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 54.3,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 54.3,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 56.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 56.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 56.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 56.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 56.0,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 55.3,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-21",
-          "total": 55.3,
-          "verdict": "观望"
-        }
-      ]
-    },
-    {
       "slug": "muyuan-gufen",
       "name": "牧原股份",
       "symbol": "002714",
       "industry": "农林牧渔",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 53.6,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 21.2
+        "pct": 21.6
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 54.9,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 53.6,
@@ -5411,9 +5663,19 @@
           "date": "2026-11-26",
           "total": 53.6,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 53.6,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 53.6,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 53.6,
@@ -5457,19 +5719,14 @@
       "symbol": "600050",
       "industry": "通信",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 53.4,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 53.2
+        "pct": 51.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 59.6,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 53.4,
@@ -5489,9 +5746,19 @@
           "date": "2026-11-26",
           "total": 53.4,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 53.4,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 53.4,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 53.4,
@@ -5535,19 +5802,14 @@
       "symbol": "601088",
       "industry": "煤炭",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 53.1,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 97.2
+        "pct": 93.1
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 53.1,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 54.9,
@@ -5567,9 +5829,19 @@
           "date": "2026-11-26",
           "total": 53.1,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 53.1,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 53.1,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 53.1,
@@ -5613,19 +5885,14 @@
       "symbol": "601398",
       "industry": "银行",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 52.8,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 99.0
+        "pct": 98.3
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 53.8,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 53.8,
@@ -5645,9 +5912,19 @@
           "date": "2026-11-26",
           "total": 52.8,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 52.8,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 52.8,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 52.8,
@@ -5696,7 +5973,7 @@
       "symbol": "600585",
       "industry": "建筑材料",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 52.7,
         "verdict": "观望",
         "icon": "🟠",
@@ -5704,11 +5981,6 @@
         "pct": 99.4
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 52.7,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 51.7,
@@ -5728,9 +6000,19 @@
           "date": "2026-11-26",
           "total": 52.7,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 52.7,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 52.7,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 52.7,
@@ -5769,97 +6051,19 @@
       ]
     },
     {
-      "slug": "jiuzhoutong",
-      "name": "九州通",
-      "symbol": "600998",
-      "industry": "医药生物",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 52.5,
-        "verdict": "观望",
-        "icon": "🟠",
-        "metric": "PE",
-        "pct": 44.6
-      },
-      "series": [
-        {
-          "date": "2026-10-22",
-          "total": 52.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 52.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 51.2,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 51.2,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 52.5,
-          "verdict": "观望"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 52.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 51.2,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 51.2,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 52.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 52.5,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-09-29",
-          "total": 54.1,
-          "verdict": "观望"
-        }
-      ]
-    },
-    {
       "slug": "zhongguo-yinhang",
       "name": "中国银行",
       "symbol": "601988",
       "industry": "银行",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 52.3,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 99.8
+        "pct": 98.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 52.3,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 52.3,
@@ -5879,9 +6083,19 @@
           "date": "2026-11-26",
           "total": 52.3,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 52.3,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 52.3,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 52.3,
@@ -5930,19 +6144,14 @@
       "symbol": "002230",
       "industry": "计算机",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 52.2,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 25.5
+        "pct": 26.6
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 52.2,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 51.2,
@@ -5962,9 +6171,19 @@
           "date": "2026-11-26",
           "total": 52.2,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 52.2,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 52.2,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 52.2,
@@ -6013,19 +6232,14 @@
       "symbol": "002602",
       "industry": "传媒",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 52.2,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 10.6
+        "pct": 10.7
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 50.3,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 50.3,
@@ -6045,9 +6259,19 @@
           "date": "2026-11-26",
           "total": 52.2,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 52.2,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 52.2,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 52.2,
@@ -6086,24 +6310,102 @@
       ]
     },
     {
+      "slug": "shenghong-keji",
+      "name": "胜宏科技",
+      "symbol": "300476",
+      "industry": "电子",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 52.1,
+        "verdict": "观望",
+        "icon": "🟠",
+        "metric": "PE",
+        "pct": 36.7
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 55.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 52.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 57.3,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 57.3,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 52.1,
+          "verdict": "观望"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 52.1,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 57.3,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 57.3,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 52.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 55.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 41.5,
+          "verdict": "不推荐"
+        }
+      ]
+    },
+    {
       "slug": "zhongguo-jiaojian",
       "name": "中国交建",
       "symbol": "601800",
       "industry": "建筑装饰",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 51.8,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 70.6
+        "pct": 72.5
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 51.8,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-10-30",
           "total": 51.8,
@@ -6123,9 +6425,19 @@
           "date": "2026-11-26",
           "total": 51.8,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 51.8,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 51.8,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 51.8,
@@ -6164,19 +6476,14 @@
       "symbol": "601728",
       "industry": "通信",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 50.9,
         "verdict": "观望",
         "icon": "🟠",
         "metric": "PE",
-        "pct": 98.8
+        "pct": 93.1
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 54.6,
-          "verdict": "观望"
-        },
         {
           "date": "2026-10-30",
           "total": 54.6,
@@ -6196,9 +6503,19 @@
           "date": "2026-11-26",
           "total": 50.9,
           "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 50.9,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 50.9,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 50.9,
@@ -6232,158 +6549,80 @@
       ]
     },
     {
-      "slug": "zhongguo-jianzhu",
-      "name": "中国建筑",
-      "symbol": "601668",
-      "industry": "建筑装饰",
+      "slug": "youchu-yinhang",
+      "name": "邮储银行",
+      "symbol": "601658",
+      "industry": "银行",
       "latest": {
-        "date": "2026-11-26",
-        "total": 49.5,
-        "verdict": "不推荐",
-        "icon": "🔴",
+        "date": "2026-12-10",
+        "total": 50.7,
+        "verdict": "观望",
+        "icon": "🟠",
         "metric": "PE",
-        "pct": 77.0
+        "pct": 84.5
       },
       "series": [
         {
           "date": "2026-10-30",
-          "total": 51.8,
+          "total": 55.3,
           "verdict": "观望"
         },
         {
           "date": "2026-11-05",
-          "total": 49.5,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 49.5,
-          "verdict": "不推荐"
+          "total": 50.7,
+          "verdict": "观望"
         },
         {
           "date": "2026-11-19",
-          "total": 49.5,
-          "verdict": "不推荐"
+          "total": 50.7,
+          "verdict": "观望"
         },
         {
           "date": "2026-11-26",
-          "total": 49.5,
+          "total": 48.9,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 50.7,
+          "verdict": "观望"
         }
       ],
       "history": [
         {
+          "date": "2026-12-10",
+          "total": 50.7,
+          "verdict": "观望"
+        },
+        {
           "date": "2026-11-26",
-          "total": 49.5,
+          "total": 48.9,
           "verdict": "不推荐"
         },
         {
           "date": "2026-11-19",
-          "total": 49.5,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 49.5,
-          "verdict": "不推荐"
+          "total": 50.7,
+          "verdict": "观望"
         },
         {
           "date": "2026-11-05",
-          "total": 49.5,
-          "verdict": "不推荐"
+          "total": 50.7,
+          "verdict": "观望"
         },
         {
           "date": "2026-10-30",
-          "total": 51.8,
+          "total": 55.3,
           "verdict": "观望"
         },
         {
           "date": "2026-10-22",
-          "total": 51.8,
+          "total": 55.3,
           "verdict": "观望"
         },
         {
-          "date": "2026-09-24",
-          "total": 51.4,
+          "date": "2026-09-29",
+          "total": 55.3,
           "verdict": "观望"
-        }
-      ]
-    },
-    {
-      "slug": "hangfa-dongli",
-      "name": "航发动力",
-      "symbol": "600893",
-      "industry": "国防军工",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 49.2,
-        "verdict": "不推荐",
-        "icon": "🔴",
-        "metric": "PE",
-        "pct": 78.5
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 49.2,
-          "verdict": "不推荐"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 49.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 47.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 48.0,
-          "verdict": "不推荐"
         }
       ]
     },
@@ -6393,19 +6632,14 @@
       "symbol": "601288",
       "industry": "银行",
       "latest": {
-        "date": "2026-11-26",
-        "total": 49.0,
-        "verdict": "不推荐",
-        "icon": "🔴",
+        "date": "2026-12-10",
+        "total": 50.0,
+        "verdict": "观望",
+        "icon": "🟠",
         "metric": "PE",
-        "pct": 97.9
+        "pct": 94.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 50.0,
-          "verdict": "观望"
-        },
         {
           "date": "2026-11-05",
           "total": 50.0,
@@ -6425,9 +6659,19 @@
           "date": "2026-11-26",
           "total": 49.0,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 50.0,
+          "verdict": "观望"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 50.0,
+          "verdict": "观望"
+        },
         {
           "date": "2026-11-26",
           "total": 49.0,
@@ -6471,75 +6715,246 @@
       ]
     },
     {
-      "slug": "youchu-yinhang",
-      "name": "邮储银行",
-      "symbol": "601658",
-      "industry": "银行",
+      "slug": "zhongguo-jianzhu",
+      "name": "中国建筑",
+      "symbol": "601668",
+      "industry": "建筑装饰",
       "latest": {
-        "date": "2026-11-26",
-        "total": 48.9,
+        "date": "2026-12-10",
+        "total": 49.5,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 88.6
+        "pct": 76.7
       },
       "series": [
         {
-          "date": "2026-10-22",
-          "total": 55.3,
-          "verdict": "观望"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 55.3,
-          "verdict": "观望"
-        },
-        {
           "date": "2026-11-05",
-          "total": 50.7,
-          "verdict": "观望"
+          "total": 49.5,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 49.5,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-11-19",
-          "total": 50.7,
-          "verdict": "观望"
+          "total": 49.5,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-11-26",
-          "total": 48.9,
+          "total": 49.5,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 49.5,
           "verdict": "不推荐"
         }
       ],
       "history": [
         {
+          "date": "2026-12-10",
+          "total": 49.5,
+          "verdict": "不推荐"
+        },
+        {
           "date": "2026-11-26",
-          "total": 48.9,
+          "total": 49.5,
           "verdict": "不推荐"
         },
         {
           "date": "2026-11-19",
-          "total": 50.7,
-          "verdict": "观望"
+          "total": 49.5,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 49.5,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-11-05",
-          "total": 50.7,
-          "verdict": "观望"
+          "total": 49.5,
+          "verdict": "不推荐"
         },
         {
           "date": "2026-10-30",
-          "total": 55.3,
+          "total": 51.8,
           "verdict": "观望"
         },
         {
           "date": "2026-10-22",
-          "total": 55.3,
+          "total": 51.8,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 51.4,
+          "verdict": "观望"
+        }
+      ]
+    },
+    {
+      "slug": "jiuzhoutong",
+      "name": "九州通",
+      "symbol": "600998",
+      "industry": "医药生物",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 49.4,
+        "verdict": "不推荐",
+        "icon": "🔴",
+        "metric": "PE",
+        "pct": 50.8
+      },
+      "series": [
+        {
+          "date": "2026-10-30",
+          "total": 52.5,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 51.2,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 51.2,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 52.5,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 49.4,
+          "verdict": "不推荐"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 49.4,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 52.5,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 51.2,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 51.2,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 52.5,
+          "verdict": "观望"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 52.5,
           "verdict": "观望"
         },
         {
           "date": "2026-09-29",
-          "total": 55.3,
+          "total": 54.1,
           "verdict": "观望"
+        }
+      ]
+    },
+    {
+      "slug": "hangfa-dongli",
+      "name": "航发动力",
+      "symbol": "600893",
+      "industry": "国防军工",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 49.2,
+        "verdict": "不推荐",
+        "icon": "🔴",
+        "metric": "PE",
+        "pct": 82.9
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 49.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 49.2,
+          "verdict": "不推荐"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 49.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 49.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 47.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 48.0,
+          "verdict": "不推荐"
         }
       ]
     },
@@ -6549,19 +6964,14 @@
       "symbol": "600795",
       "industry": "公用事业",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 48.4,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 60.9
+        "pct": 62.6
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 54.4,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-10-30",
           "total": 54.4,
@@ -6581,9 +6991,19 @@
           "date": "2026-11-26",
           "total": 48.4,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 48.4,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 48.4,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 48.4,
@@ -6617,24 +7037,107 @@
       ]
     },
     {
+      "slug": "jingdongfang",
+      "name": "京东方A",
+      "symbol": "000725",
+      "industry": "电子",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 48.2,
+        "verdict": "不推荐",
+        "icon": "🔴",
+        "metric": "PE",
+        "pct": 51.2
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 49.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 49.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 49.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 47.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 48.2,
+          "verdict": "不推荐"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 48.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 47.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 49.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 49.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 49.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 50.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 48.9,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 44.7,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-09-22",
+          "total": 44.7,
+          "verdict": "不推荐"
+        }
+      ]
+    },
+    {
       "slug": "zhongguo-tiejian",
       "name": "中国铁建",
       "symbol": "601186",
       "industry": "建筑装饰",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 48.0,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 62.4
+        "pct": 62.0
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 50.5,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-10-30",
           "total": 50.5,
@@ -6654,9 +7157,19 @@
           "date": "2026-11-26",
           "total": 48.0,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 48.0,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 48.0,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 48.0,
@@ -6690,102 +7203,19 @@
       ]
     },
     {
-      "slug": "huagong-keji",
-      "name": "华工科技",
-      "symbol": "000988",
-      "industry": "机械设备",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 47.6,
-        "verdict": "不推荐",
-        "icon": "🔴",
-        "metric": "PE",
-        "pct": 25.1
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 46.8,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 47.6,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 47.6,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 47.6,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 47.6,
-          "verdict": "不推荐"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 47.6,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 47.6,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 47.6,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 47.6,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 46.8,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 43.8,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 41.1,
-          "verdict": "不推荐"
-        }
-      ]
-    },
-    {
       "slug": "baogang-gufen",
       "name": "宝钢股份",
       "symbol": "600019",
       "industry": "钢铁",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 47.3,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 76.0
+        "pct": 76.2
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 49.6,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 47.3,
@@ -6805,9 +7235,19 @@
           "date": "2026-11-26",
           "total": 47.3,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 47.3,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 47.3,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 47.3,
@@ -6856,19 +7296,14 @@
       "symbol": "601000",
       "industry": "交通运输",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 47.3,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 84.7
+        "pct": 85.2
       },
       "series": [
-        {
-          "date": "2026-10-22",
-          "total": 51.4,
-          "verdict": "观望"
-        },
         {
           "date": "2026-10-30",
           "total": 51.4,
@@ -6888,9 +7323,19 @@
           "date": "2026-11-26",
           "total": 47.3,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 47.3,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 47.3,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 47.3,
@@ -6924,107 +7369,19 @@
       ]
     },
     {
-      "slug": "jingdongfang",
-      "name": "京东方A",
-      "symbol": "000725",
-      "industry": "电子",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 47.2,
-        "verdict": "不推荐",
-        "icon": "🔴",
-        "metric": "PE",
-        "pct": 52.1
-      },
-      "series": [
-        {
-          "date": "2026-10-30",
-          "total": 50.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 49.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 49.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 49.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 47.2,
-          "verdict": "不推荐"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 47.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 49.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-12",
-          "total": 49.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 49.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 50.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 48.9,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-09-24",
-          "total": 44.7,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-09-22",
-          "total": 44.7,
-          "verdict": "不推荐"
-        }
-      ]
-    },
-    {
       "slug": "zhongxin-guoji",
       "name": "中芯国际",
       "symbol": "688981",
       "industry": "电子",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 46.8,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 59.5
+        "pct": 62.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 48.5,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 48.5,
@@ -7044,9 +7401,19 @@
           "date": "2026-11-26",
           "total": 46.8,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 46.8,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 46.8,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 46.8,
@@ -7090,24 +7457,102 @@
       ]
     },
     {
+      "slug": "huagong-keji",
+      "name": "华工科技",
+      "symbol": "000988",
+      "industry": "机械设备",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 46.8,
+        "verdict": "不推荐",
+        "icon": "🔴",
+        "metric": "PE",
+        "pct": 45.4
+      },
+      "series": [
+        {
+          "date": "2026-11-05",
+          "total": 47.6,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 47.6,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 47.6,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 47.6,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 46.8,
+          "verdict": "不推荐"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 46.8,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 47.6,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 47.6,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-12",
+          "total": 47.6,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 47.6,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 46.8,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 43.8,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-09-24",
+          "total": 41.1,
+          "verdict": "不推荐"
+        }
+      ]
+    },
+    {
       "slug": "zhongyou-ziben",
       "name": "中油资本",
       "symbol": "000617",
       "industry": "非银金融",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 46.7,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 58.7
+        "pct": 64.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 46.7,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 46.7,
@@ -7127,9 +7572,19 @@
           "date": "2026-11-26",
           "total": 46.7,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 46.7,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 46.7,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 46.7,
@@ -7173,24 +7628,97 @@
       ]
     },
     {
+      "slug": "jiaotong-yinhang",
+      "name": "交通银行",
+      "symbol": "601328",
+      "industry": "银行",
+      "latest": {
+        "date": "2026-12-10",
+        "total": 46.2,
+        "verdict": "不推荐",
+        "icon": "🔴",
+        "metric": "PE",
+        "pct": 99.9
+      },
+      "series": [
+        {
+          "date": "2026-10-30",
+          "total": 46.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 46.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 46.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 44.5,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 46.2,
+          "verdict": "不推荐"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "total": 46.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-26",
+          "total": 44.5,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-19",
+          "total": 46.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-11-05",
+          "total": 46.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-10-30",
+          "total": 46.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-10-22",
+          "total": 46.2,
+          "verdict": "不推荐"
+        },
+        {
+          "date": "2026-09-29",
+          "total": 46.2,
+          "verdict": "不推荐"
+        }
+      ]
+    },
+    {
       "slug": "nanjing-gaoke",
       "name": "南京高科",
       "symbol": "600064",
       "industry": "房地产",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 44.7,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 83.3
+        "pct": 83.7
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 44.7,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 42.4,
@@ -7210,9 +7738,19 @@
           "date": "2026-11-26",
           "total": 44.7,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 44.7,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 44.7,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 44.7,
@@ -7251,97 +7789,19 @@
       ]
     },
     {
-      "slug": "jiaotong-yinhang",
-      "name": "交通银行",
-      "symbol": "601328",
-      "industry": "银行",
-      "latest": {
-        "date": "2026-11-26",
-        "total": 44.5,
-        "verdict": "不推荐",
-        "icon": "🔴",
-        "metric": "PE",
-        "pct": 100.0
-      },
-      "series": [
-        {
-          "date": "2026-10-22",
-          "total": 46.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 46.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 46.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 46.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-26",
-          "total": 44.5,
-          "verdict": "不推荐"
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-26",
-          "total": 44.5,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-19",
-          "total": 46.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-11-05",
-          "total": 46.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-30",
-          "total": 46.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-10-22",
-          "total": 46.2,
-          "verdict": "不推荐"
-        },
-        {
-          "date": "2026-09-29",
-          "total": 46.2,
-          "verdict": "不推荐"
-        }
-      ]
-    },
-    {
       "slug": "baoli-fazhan",
       "name": "保利发展",
       "symbol": "600048",
       "industry": "房地产",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 42.8,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 91.5
+        "pct": 91.8
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 42.3,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 42.8,
@@ -7361,9 +7821,19 @@
           "date": "2026-11-26",
           "total": 42.8,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 42.8,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 42.8,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 42.8,
@@ -7407,19 +7877,14 @@
       "symbol": "600177",
       "industry": "纺织服饰",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 39.3,
         "verdict": "不推荐",
         "icon": "🔴",
         "metric": "PE",
-        "pct": 86.7
+        "pct": 87.9
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 39.3,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 39.3,
@@ -7439,9 +7904,19 @@
           "date": "2026-11-26",
           "total": 39.3,
           "verdict": "不推荐"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 39.3,
+          "verdict": "不推荐"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 39.3,
+          "verdict": "不推荐"
+        },
         {
           "date": "2026-11-26",
           "total": 39.3,
@@ -7485,19 +7960,14 @@
       "symbol": "000625",
       "industry": "汽车",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-12-10",
         "total": 38.6,
         "verdict": "远离",
         "icon": "❌",
         "metric": "PE",
-        "pct": 94.8
+        "pct": 94.7
       },
       "series": [
-        {
-          "date": "2026-10-30",
-          "total": 40.1,
-          "verdict": "不推荐"
-        },
         {
           "date": "2026-11-05",
           "total": 38.6,
@@ -7517,9 +7987,19 @@
           "date": "2026-11-26",
           "total": 38.6,
           "verdict": "远离"
+        },
+        {
+          "date": "2026-12-10",
+          "total": 38.6,
+          "verdict": "远离"
         }
       ],
       "history": [
+        {
+          "date": "2026-12-10",
+          "total": 38.6,
+          "verdict": "远离"
+        },
         {
           "date": "2026-11-26",
           "total": 38.6,
