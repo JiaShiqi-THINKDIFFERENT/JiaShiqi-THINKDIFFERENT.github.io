@@ -468,6 +468,58 @@
           "需求稳定性": 23,
           "进入壁垒": 22
         }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "600519",
+        "slug": "guizhou-maotai",
+        "name": "贵州茅台",
+        "close": null,
+        "pe_pct": 21.4,
+        "pb_pct": 13.2,
+        "dv_pct": 79.0,
+        "scores": {
+          "industry": 92,
+          "company": 68.0,
+          "price": 78.1,
+          "total": 74.9
+        },
+        "verdict": "推荐",
+        "vetoes": [],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 4,
+            "f_available": 8,
+            "f_part": 6.0,
+            "f_note": "F-Score 4/8(可得项归一)",
+            "roe_mean": 32.6,
+            "roe_part": 8,
+            "roe_note": "ROE均值 32.6%，显著创造价值",
+            "cash_conv": 0.75,
+            "q_part": 5,
+            "q_note": "现金含量 0.75，一般",
+            "total": 19.0
+          },
+          "ts_adj": 5.0,
+          "ts_note": "ROE 均值 32.6% 且一致性高，长期盈利质量强",
+          "price_notes": [
+            "股息率分位 79%",
+            "PE-TTM 23.0 倍"
+          ],
+          "moat": 26,
+          "management": 18,
+          "pricing_power_adj": 4,
+          "roe_mean": 32.6,
+          "revenue_cagr": 17.5
+        },
+        "qual_rationale": "高端酱香白酒双寡头之一；品牌稀缺性为最强护城河（产区+工艺+时间构成供给刚性），历史上多次顺利提价；需求具社交与收藏属性，长期稳定但受政策与消费景气扰动；管理层国企背景下分红承诺明确（75%分红率+特别分红）。风险：消费税改革、年轻一代饮酒习惯变化。",
+        "industry_detail": {
+          "格局": 24,
+          "定价权": 23,
+          "需求稳定性": 23,
+          "进入壁垒": 22
+        }
       }
     ],
     "yili-gufen": [
@@ -924,6 +976,58 @@
           "price_notes": [
             "股息率分位 72%",
             "PE-TTM 22.0 倍"
+          ],
+          "moat": 18,
+          "management": 14,
+          "pricing_power_adj": 2,
+          "roe_mean": 22.3,
+          "revenue_cagr": 7.5
+        },
+        "qual_rationale": "乳制品双寡头（与蒙牛合计份额约七成），常温奶格局稳固但行业整体增长放缓；成本（原奶价格）波动向下游传导能力中等；品牌+渠道下沉构成主要壁垒；管理层激励充分但存在多元化并购摊薄回报的争议。",
+        "industry_detail": {
+          "格局": 19,
+          "定价权": 14,
+          "需求稳定性": 20,
+          "进入壁垒": 15
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "600887",
+        "slug": "yili-gufen",
+        "name": "伊利股份",
+        "close": null,
+        "pe_pct": 38.5,
+        "pb_pct": 37.1,
+        "dv_pct": 71.3,
+        "scores": {
+          "industry": 68,
+          "company": 65.7,
+          "price": 64.1,
+          "total": 61.4
+        },
+        "verdict": "可关注",
+        "vetoes": [],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 8,
+            "f_available": 9,
+            "f_part": 10.7,
+            "f_note": "F-Score 8/9(可得项归一)",
+            "roe_mean": 22.3,
+            "roe_part": 8,
+            "roe_note": "ROE均值 22.3%，显著创造价值",
+            "cash_conv": 1.24,
+            "q_part": 10,
+            "q_note": "现金含量 1.24，优",
+            "total": 28.7
+          },
+          "ts_adj": 5.0,
+          "ts_note": "ROE 均值 22.3% 且一致性高，长期盈利质量强",
+          "price_notes": [
+            "股息率分位 71%",
+            "PE-TTM 21.7 倍"
           ],
           "moat": 18,
           "management": 14,
@@ -1408,6 +1512,58 @@
           "需求稳定性": 15,
           "进入壁垒": 18
         }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "000333",
+        "slug": "meidi-jituan",
+        "name": "美的集团",
+        "close": null,
+        "pe_pct": 48.2,
+        "pb_pct": 46.7,
+        "dv_pct": 81.7,
+        "scores": {
+          "industry": 68,
+          "company": 68.3,
+          "price": 74.1,
+          "total": 64.8
+        },
+        "verdict": "可关注",
+        "vetoes": [],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 7,
+            "f_available": 9,
+            "f_part": 9.3,
+            "f_note": "F-Score 7/9(可得项归一)",
+            "roe_mean": 23.4,
+            "roe_part": 8,
+            "roe_note": "ROE均值 23.4%，显著创造价值",
+            "cash_conv": 1.21,
+            "q_part": 10,
+            "q_note": "现金含量 1.21，优",
+            "total": 27.3
+          },
+          "ts_adj": 5.0,
+          "ts_note": "ROE 均值 23.4% 且一致性高，长期盈利质量强",
+          "price_notes": [
+            "股息率分位 82%",
+            "PE-TTM 14.6 倍"
+          ],
+          "moat": 19,
+          "management": 17,
+          "pricing_power_adj": 2,
+          "roe_mean": 23.4,
+          "revenue_cagr": 12.4
+        },
+        "qual_rationale": "白电三强之一，全品类+全球化布局，规模与供应链效率构成成本优势；家电需求与地产/更新周期相关，稳定性中等；职业经理人治理优秀，回购分红积极，资本配置业内领先（库卡/TOT 收购理性）。风险：海外需求波动、原材料成本。",
+        "industry_detail": {
+          "格局": 20,
+          "定价权": 15,
+          "需求稳定性": 15,
+          "进入壁垒": 18
+        }
       }
     ],
     "ningde-shidai": [
@@ -1864,6 +2020,58 @@
           "price_notes": [
             "股息率分位 92%",
             "PE-TTM 10.6 倍"
+          ],
+          "moat": 24,
+          "management": 16,
+          "pricing_power_adj": 2,
+          "roe_mean": 19.1,
+          "revenue_cagr": 45.1
+        },
+        "qual_rationale": "动力电池全球市占率约三分之一、连续多年第一；技术迭代（麒麟/神行电池）+产能规模+客户绑定构成壁垒；但下游车企强势、碳酸锂价格波动使议价地位承压；需求受益电动化长趋势但行业价格战激烈。管理层技术出身、战略聚焦。",
+        "industry_detail": {
+          "格局": 22,
+          "定价权": 13,
+          "需求稳定性": 20,
+          "进入壁垒": 20
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "300750",
+        "slug": "ningde-shidai",
+        "name": "宁德时代",
+        "close": null,
+        "pe_pct": 0.5,
+        "pb_pct": 0.5,
+        "dv_pct": 91.1,
+        "scores": {
+          "industry": 75,
+          "company": 69.0,
+          "price": 100,
+          "total": 73.7
+        },
+        "verdict": "推荐",
+        "vetoes": [],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 6,
+            "f_available": 9,
+            "f_part": 8.0,
+            "f_note": "F-Score 6/9(可得项归一)",
+            "roe_mean": 19.1,
+            "roe_part": 8,
+            "roe_note": "ROE均值 19.1%，显著创造价值",
+            "cash_conv": 1.85,
+            "q_part": 10,
+            "q_note": "现金含量 1.85，优",
+            "total": 26.0
+          },
+          "ts_adj": 3.0,
+          "ts_note": "ROE 均值 19.1%，一致性中等",
+          "price_notes": [
+            "股息率分位 91%",
+            "PE-TTM 10.9 倍"
           ],
           "moat": 24,
           "management": 16,
@@ -2352,6 +2560,60 @@
           "需求稳定性": 20,
           "进入壁垒": 16
         }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "002594",
+        "slug": "biyadi",
+        "name": "比亚迪",
+        "close": null,
+        "pe_pct": 5.4,
+        "pb_pct": 13.4,
+        "dv_pct": 63.0,
+        "scores": {
+          "industry": 64,
+          "company": 50.3,
+          "price": 84.9,
+          "total": 58.0
+        },
+        "verdict": "不推荐",
+        "vetoes": [
+          "Altman Z-Score 破产高危"
+        ],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 4,
+            "f_available": 9,
+            "f_part": 5.3,
+            "f_note": "F-Score 4/9(可得项归一)",
+            "roe_mean": 11.7,
+            "roe_part": 4,
+            "roe_note": "ROE均值 11.7%，一般",
+            "cash_conv": 1.81,
+            "q_part": 10,
+            "q_note": "现金含量 1.81，优",
+            "total": 19.3
+          },
+          "ts_adj": 0.0,
+          "ts_note": "时序趋势中性",
+          "price_notes": [
+            "股息率分位 63%",
+            "PE-TTM 21.6 倍"
+          ],
+          "moat": 17,
+          "management": 14,
+          "pricing_power_adj": 0,
+          "roe_mean": 11.7,
+          "revenue_cagr": 25.6
+        },
+        "qual_rationale": "新能源车渗透率提升长逻辑明确，但整车环节竞争极其激烈、价格战常态化；垂直整合（电池-半导体-整车）带来成本优势，品牌溢价有限；管理层技术激进派（王传福），垂直一体化战略执行强，但多元化资本开支大、股东回报偏少。",
+        "industry_detail": {
+          "格局": 18,
+          "定价权": 10,
+          "需求稳定性": 20,
+          "进入壁垒": 16
+        }
       }
     ],
     "zhaoshang-yinhang": [
@@ -2789,6 +3051,58 @@
         "verdict": "可关注",
         "vetoes": [],
         "degraded": false,
+        "detail": {
+          "fin": {
+            "f_score": 4,
+            "f_available": 6,
+            "f_part": 8.0,
+            "f_note": "F-Score 4/6(可得项归一)",
+            "roe_mean": 14.8,
+            "roe_part": 6,
+            "roe_note": "ROE均值 14.8%，创造价值",
+            "cash_conv": 3.01,
+            "q_part": 10,
+            "q_note": "现金含量 3.01，优",
+            "total": 24.0
+          },
+          "ts_adj": 0.0,
+          "ts_note": "时序趋势中性",
+          "price_notes": [
+            "股息率分位 73%",
+            "PE-TTM 7.0 倍"
+          ],
+          "moat": 21,
+          "management": 15,
+          "pricing_power_adj": 2,
+          "roe_mean": 14.8,
+          "revenue_cagr": 5.4
+        },
+        "qual_rationale": "零售银行标杆，AUM 规模与财富管理业务领先，负债端低成本存款优势显著（净息差高于同业）；银行牌照壁垒高；金融需求永续；零售客户粘性（App+金葵花体系）构成转换成本。风险：息差收窄、地产敞口、财富管理费率下行。管理层经历波动后恢复稳定，分红率约 35%。",
+        "industry_detail": {
+          "格局": 20,
+          "定价权": 14,
+          "需求稳定性": 22,
+          "进入壁垒": 22
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "600036",
+        "slug": "zhaoshang-yinhang",
+        "name": "招商银行",
+        "close": null,
+        "pe_pct": 31.2,
+        "pb_pct": 12.7,
+        "dv_pct": 72.9,
+        "scores": {
+          "industry": 78,
+          "company": 60.0,
+          "price": 77.1,
+          "total": 65.7
+        },
+        "verdict": "可关注",
+        "vetoes": [],
+        "degraded": true,
         "detail": {
           "fin": {
             "f_score": 4,
@@ -3292,6 +3606,58 @@
           "需求稳定性": 24,
           "进入壁垒": 24
         }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "601398",
+        "slug": "gongshang-yinhang",
+        "name": "工商银行",
+        "close": null,
+        "pe_pct": 97.3,
+        "pb_pct": 66.6,
+        "dv_pct": 2.7,
+        "scores": {
+          "industry": 78,
+          "company": 55.0,
+          "price": 33.4,
+          "total": 51.0
+        },
+        "verdict": "观望",
+        "vetoes": [],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 4,
+            "f_available": 6,
+            "f_part": 8.0,
+            "f_note": "F-Score 4/6(可得项归一)",
+            "roe_mean": 11.6,
+            "roe_part": 4,
+            "roe_note": "ROE均值 11.6%，一般",
+            "cash_conv": 5.13,
+            "q_part": 10,
+            "q_note": "现金含量 5.13，优",
+            "total": 22.0
+          },
+          "ts_adj": 0.0,
+          "ts_note": "时序趋势中性",
+          "price_notes": [
+            "股息率分位 3%",
+            "PE-TTM 8.4 倍"
+          ],
+          "moat": 20,
+          "management": 13,
+          "pricing_power_adj": 0,
+          "roe_mean": 11.6,
+          "revenue_cagr": 2.4
+        },
+        "qual_rationale": "宇宙行：规模第一、网点覆盖最广、存款基础雄厚；牌照+规模构成极高进入壁垒；信贷需求与经济总量同步、永续；但利率管制下定价权弱、让利政策周期性压缩息差；经营稳健、分红率 30% 持续多年。成长性有限，属类债券收息资产。",
+        "industry_detail": {
+          "格局": 20,
+          "定价权": 10,
+          "需求稳定性": 24,
+          "进入壁垒": 24
+        }
       }
     ],
     "nongye-yinhang": [
@@ -3762,6 +4128,58 @@
           "需求稳定性": 24,
           "进入壁垒": 24
         }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "601288",
+        "slug": "nongye-yinhang",
+        "name": "农业银行",
+        "close": null,
+        "pe_pct": 93.8,
+        "pb_pct": 83.3,
+        "dv_pct": 7.8,
+        "scores": {
+          "industry": 77,
+          "company": 53.0,
+          "price": 26.5,
+          "total": 48.3
+        },
+        "verdict": "不推荐",
+        "vetoes": [],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 4,
+            "f_available": 6,
+            "f_part": 8.0,
+            "f_note": "F-Score 4/6(可得项归一)",
+            "roe_mean": 11.2,
+            "roe_part": 4,
+            "roe_note": "ROE均值 11.2%，一般",
+            "cash_conv": 7.26,
+            "q_part": 10,
+            "q_note": "现金含量 7.26，优",
+            "total": 22.0
+          },
+          "ts_adj": 0.0,
+          "ts_note": "时序趋势中性",
+          "price_notes": [
+            "股息率分位 8%",
+            "PE-TTM 8.4 倍"
+          ],
+          "moat": 19,
+          "management": 12,
+          "pricing_power_adj": 0,
+          "roe_mean": 11.2,
+          "revenue_cagr": 4.1
+        },
+        "qual_rationale": "县域金融龙头，网点下沉最广，受益县域信贷需求增长；同工商银行类似属牌照+规模壁垒型资产，定价权弱、息差承压；分红率 30% 左右，县域战略带来相对更高的规模增速；资产质量受涉农与地方政府敞口影响。",
+        "industry_detail": {
+          "格局": 19,
+          "定价权": 10,
+          "需求稳定性": 24,
+          "进入壁垒": 24
+        }
       }
     ],
     "hengru-yiyao": [
@@ -4218,6 +4636,58 @@
           "price_notes": [
             "股息率分位 77%",
             "PE-TTM 36.5 倍"
+          ],
+          "moat": 14,
+          "management": 13,
+          "pricing_power_adj": -4,
+          "roe_mean": 17.9,
+          "revenue_cagr": 12.3
+        },
+        "qual_rationale": "老龄化驱动医药长期刚需，创新药管线国内最厚（ 多款 ADC/GLP-1 在研）；但集采+医保谈判系统性剥夺了仿制药/创新药定价权，行业格局受政策重塑；药品批文与临床数据构成壁垒，销售体系改革中；管理层交接后创新转型坚定但业绩弹性尚待验证。定价权为短板（无定价权扣分）。",
+        "industry_detail": {
+          "格局": 18,
+          "定价权": 8,
+          "需求稳定性": 22,
+          "进入壁垒": 18
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "600276",
+        "slug": "hengru-yiyao",
+        "name": "恒瑞医药",
+        "close": null,
+        "pe_pct": 0.9,
+        "pb_pct": 2.2,
+        "dv_pct": 86.0,
+        "scores": {
+          "industry": 66,
+          "company": 52.5,
+          "price": 89,
+          "total": 56.4
+        },
+        "verdict": "观望",
+        "vetoes": [],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 3,
+            "f_available": 8,
+            "f_part": 4.5,
+            "f_note": "F-Score 3/8(可得项归一)",
+            "roe_mean": 17.9,
+            "roe_part": 8,
+            "roe_note": "ROE均值 17.9%，显著创造价值",
+            "cash_conv": 1.46,
+            "q_part": 10,
+            "q_note": "现金含量 1.46，优",
+            "total": 22.5
+          },
+          "ts_adj": 3.0,
+          "ts_note": "ROE 均值 17.9%，一致性中等",
+          "price_notes": [
+            "股息率分位 86%",
+            "PE-TTM 35.9 倍"
           ],
           "moat": 14,
           "management": 13,
@@ -4714,6 +5184,60 @@
           "需求稳定性": 21,
           "进入壁垒": 25
         }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "688981",
+        "slug": "zhongxin-guoji",
+        "name": "中芯国际",
+        "close": null,
+        "pe_pct": 57.5,
+        "pb_pct": 81.0,
+        "dv_pct": null,
+        "scores": {
+          "industry": 78,
+          "company": 51.3,
+          "price": 21.7,
+          "total": 46.8
+        },
+        "verdict": "不推荐",
+        "vetoes": [
+          "Altman Z-Score 破产高危"
+        ],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 7,
+            "f_available": 9,
+            "f_part": 9.3,
+            "f_note": "F-Score 7/9(可得项归一)",
+            "roe_mean": 5.8,
+            "roe_part": 2,
+            "roe_note": "ROE均值 5.8%，偏低",
+            "cash_conv": 3.98,
+            "q_part": 10,
+            "q_note": "现金含量 3.98，优",
+            "total": 21.3
+          },
+          "ts_adj": 0.0,
+          "ts_note": "时序趋势中性",
+          "price_notes": [
+            "无股息数据",
+            "PE-TTM 120.1 倍"
+          ],
+          "moat": 18,
+          "management": 12,
+          "pricing_power_adj": 0,
+          "roe_mean": 5.8,
+          "revenue_cagr": 41.7
+        },
+        "qual_rationale": "大陆晶圆代工绝对龙头、全球前三，成熟制程产能规模+国产替代政策构成强壁垒；设备与先进制程受出口管制约束是核心风险；下游需求（消费电子/工业/汽车）周期波动；重资产模式资本开支巨大、折旧压制利润；国资治理下股东回报弱（从未分红）。",
+        "industry_detail": {
+          "格局": 20,
+          "定价权": 12,
+          "需求稳定性": 21,
+          "进入壁垒": 25
+        }
       }
     ],
     "wuxi-apptec": [
@@ -5170,6 +5694,58 @@
           "price_notes": [
             "股息率分位 76%",
             "PE-TTM 17.9 倍"
+          ],
+          "moat": 22,
+          "management": 16,
+          "pricing_power_adj": 0,
+          "roe_mean": 17.8,
+          "revenue_cagr": 25.0
+        },
+        "qual_rationale": "全球小分子 CDMO 龙头、CRDMO 一体化平台（药物发现→临床→商业化生产全程承接），长尾客户+follow 服务模式带来高复购与订单粘性，工程师红利构成成本优势；但 CXO 行业整体对大药企客户议价权有限，海外收入占比高使地缘政治（美国生物安全法案类立法）成为持续悬顶风险；需求与全球生物医药投融资景气度强相关，周期波动明显；管理层创始人专业背景强、回购分红积极。",
+        "industry_detail": {
+          "格局": 20,
+          "定价权": 12,
+          "需求稳定性": 18,
+          "进入壁垒": 18
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "symbol": "603259",
+        "slug": "wuxi-apptec",
+        "name": "药明康德",
+        "close": null,
+        "pe_pct": 13.8,
+        "pb_pct": 34.1,
+        "dv_pct": 75.4,
+        "scores": {
+          "industry": 68,
+          "company": 65.0,
+          "price": 76.1,
+          "total": 62.2
+        },
+        "verdict": "可关注",
+        "vetoes": [],
+        "degraded": true,
+        "detail": {
+          "fin": {
+            "f_score": 6,
+            "f_available": 9,
+            "f_part": 8.0,
+            "f_note": "F-Score 6/9(可得项归一)",
+            "roe_mean": 17.8,
+            "roe_part": 8,
+            "roe_note": "ROE均值 17.8%，显著创造价值",
+            "cash_conv": 0.9,
+            "q_part": 8,
+            "q_note": "现金含量 0.90，良",
+            "total": 24.0
+          },
+          "ts_adj": 3.0,
+          "ts_note": "ROE 均值 17.8%，一致性中等",
+          "price_notes": [
+            "股息率分位 75%",
+            "PE-TTM 17.2 倍"
           ],
           "moat": 22,
           "management": 16,
@@ -41012,7 +41588,7 @@
       }
     ]
   },
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "stocks": {
     "guizhou-maotai": {
       "name": "贵州茅台",
